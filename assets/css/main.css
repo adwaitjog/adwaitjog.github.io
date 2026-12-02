@@ -306,7 +306,7 @@ main { flex: 1; padding-top: 40px; padding-bottom: 56px; }
 .support { font-size: .95rem; color: var(--muted); border-top: 1px solid var(--border); padding-top: 14px; }
 
 /* People: current members and Ph.D. alumni side by side, collaborators below */
-.people-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 32px; align-items: start; }
+.people-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 32px; align-items: stretch; }
 .people-col > h3:first-child { margin-top: 8px; }
 .member-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
 .member { position: relative; background: var(--surface); border-radius: var(--radius); padding: 14px 16px; border-top: 3px solid var(--member-top); }
@@ -327,6 +327,13 @@ main { flex: 1; padding-top: 40px; padding-bottom: 56px; }
 .mj-step { padding: 2px 9px; border-radius: 999px; background: var(--bg); border: 1px solid var(--border); color: var(--text); }
 .mj-years { color: var(--muted); font-variant-numeric: tabular-nums; }
 .mj-arrow { color: var(--orange); font-weight: 700; }
+/* "Join or Collaborate" card: fills the space under Current Members down to the alumni column */
+#team { display: flex; flex-direction: column; }
+.join-note {
+  flex: 1; display: flex; flex-direction: column; justify-content: center;
+  margin: 10px 0 0; padding: 18px 20px; background: var(--surface); border-radius: var(--radius); border-left: 3px solid var(--orange);
+}
+.join-note p { margin: 0; }
 
 /* Master's and undergraduate alumni */
 .alumni-cards { display: grid; gap: 16px; }
@@ -373,6 +380,7 @@ main { flex: 1; padding-top: 40px; padding-bottom: 56px; }
 
 @media (max-width: 900px) {
   .collab-grid { grid-template-columns: 1fr; }
+  .join-note { flex: none; }   /* alumni column is much taller here; don't stretch the card */
 }
 
 /* Tablets in portrait: single-column home page with photo beside the name */
