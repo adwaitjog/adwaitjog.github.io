@@ -28,7 +28,7 @@ author:
   dblp: https://dblp.org/pid/64/11467.html
   orcid: https://orcid.org/0000-0002-5525-7204
   linkedin: https://www.linkedin.com/in/adwaitjog/
-  group: /group.html
+  group: https://adwaitjog.org/   # lab domain; forwards to /group.html
   profile: https://engineering.virginia.edu/faculty/adwait-jog
 
 nav:
